@@ -2,7 +2,7 @@
 
 How the model got here is in [`docs/HISTORY.md`](docs/HISTORY.md).
 
-1. **Digitize the archive.** 3,259 kuis, 11,647 pages. Start with a first batch of kuis, look at the results, then go on.
+1. **Digitize the archive.** 3,259 kuis, 11,647 pages. **Batch 1 complete** (`omr_pipeline/digitize_archive.py`): **62 kuis across 62 distinct books (150 pages, 5,692 bars, 54,685 notes)** digitized end-to-end with `mula v0.3.0` + `П`/`V` bowing (2,897 marks) + Viterbi tablature + MIDI at **92.02% valid-meter bars** (11 Gold 100%, 35 Silver 90%+, 16 Review, 0 failed), harvesting **824 leak-free gold staves** and **224 fixable broken-meter hard staves** for `v0.4.0`. Resume Batch 2+ anytime (`digitize_archive.py` skips completed IDs automatically).
 2. **Handwriting.** `mula` reads 9 of 29 handwritten bars. It needs bars corrected by hand; so far 108 were usable.
 3. **A better test.** The 31 locked staves lack 23 printed grace notes and one staff has wrong triplets. A musician should
    confirm the corrected copy in `benchmarks/gold_corrected/` and the 100 new bars. Aday and Sarzhaylau still need full

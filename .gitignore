@@ -25,6 +25,7 @@ omr_training/*.zip
 
 # Private repo cache, mined real scans & local review renders
 omr_pipeline/repo_cache/
+archive_digitized/
 omr_training/noisy_student_real*/
 omr_review_app/data/
 omr_output/*
